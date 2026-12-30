@@ -2,6 +2,10 @@
 
 A scientific and graphing calculator built with PyQt6 and Matplotlib.
 
+![Graphing mode with four functions plotted](docs/graphing.png)
+
+![Scientific mode with keypad and history](docs/scientific.png)
+
 ## Run
 
 Needs Python 3.10 or newer.
@@ -36,3 +40,7 @@ Run the tests with `.venv/bin/python -m unittest`.
 - `calculator/engine.py`: tokeniser, parser and evaluators (no `eval`, no UI)
 - `calculator/sampling.py`: turns a function into points, handling asymptotes and domain edges
 - `calculator/ui/`: the window, both modes, the canvas and the theme
+
+## License
+
+[MIT](LICENSE)
